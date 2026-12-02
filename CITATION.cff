@@ -1,0 +1,11 @@
+cff-version: 1.0.0
+message: "If you use this resources, please cite it as below."
+authors:
+- family-names: "Vázquez-Veloso"
+  given-names: "Aitor"
+  orcid: "https://orcid.org/0000-0003-0227-506X"
+title: 'A parameterized R tool to extract, process, and summarize historical and future (CMIP6) WorldClim climate data based on geographic coordinates.'
+version: 1.0.0
+doi: 
+date-released: 2026-08-26
+url: "https://github.com/aitorvv/WorldClimExtractR"
